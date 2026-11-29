@@ -10,6 +10,10 @@ sources=[
  ('Makeup by Mario','SurrealSkin Natural Finish Foundation','https://www.makeupbymario.com/en-nz/products/surrealskin-natural-finish-foundation'),
  ('Kosas','Revealer Skin-Improving Foundation SPF 25','https://kosas.com/products/revealer-skin-improving-foundation-spf-25'),
 ]
+sources.extend([
+ ('Rare Beauty','Liquid Touch Weightless Foundation','https://www.rarebeauty.com/products/liquid-touch-weightless-foundation-1'),
+ ('Huda Beauty','Easy Blur Natural Airbrush Foundation','https://hudabeauty.com/en-au/products/easy-blur-natural-airbrush-foundation-with-niacinamide-hb01166m'),
+])
 robots={}
 def get(url,limit=8_000_000):
     u=urllib.parse.urlsplit(url)
