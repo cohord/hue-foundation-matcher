@@ -1,0 +1,3 @@
+# Current swatch sourcing
+
+One-off collection of public brand shade pickers from Haus Labs, Makeup by Mario and Kosas, and the Match My Foundation July 2026 identity index. Respect robots.txt, use direct public URLs, and avoid copying imagery or unverified colour values. Variant identities must match same-product data. Current inventory is not a colour measurement; keep it separate from matching. A workflow run produces a reviewable artifact and never changes the app automatically. Review results before importing. Some sites block access or do not expose swatch values. The repository and Pages site are public, although selfies are processed locally.
